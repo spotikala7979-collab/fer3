@@ -1,0 +1,6 @@
+[deploy]
+healthcheckPath = "/health"
+restartPolicyType = "on_failure"
+
+[build]
+builder = "dockerfile"
